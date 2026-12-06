@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T15:07:47Z",
+  "generated_at": "2026-12-06T23:51:41Z",
   "repos": {
     "sample-app-python": {
-      "generated_at": "2026-12-06T15:07:47Z",
+      "generated_at": "2026-12-06T23:51:41Z",
       "runs": [
         {
           "id": 46484001306,
@@ -245,7 +245,7 @@
       }
     },
     "sample-app-node": {
-      "generated_at": "2026-12-06T15:07:47Z",
+      "generated_at": "2026-12-06T23:51:41Z",
       "runs": [
         {
           "id": 22063197500,
@@ -392,42 +392,6 @@
           }
         },
         {
-          "id": 21981980341,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21981980341",
-          "created_at": "2026-02-13T09:38:09Z",
-          "updated_at": "2026-11-21T15:33:58Z",
-          "head_branch": "demo/all-pass",
-          "head_sha": "1b867f640c08af8bfd7dd8bdd4698f70dd96b2e8",
-          "event": "pull_request_target",
-          "run_number": 12,
-          "run_started_at": "2026-02-13T09:38:09Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
-          "id": 21981012603,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "failure",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21981012603",
-          "created_at": "2026-02-13T09:05:35Z",
-          "updated_at": "2026-11-21T15:27:38Z",
-          "head_branch": "demo/test-failure",
-          "head_sha": "d01994e25a53963deee38fde3fa6503f266fbcff",
-          "event": "pull_request_target",
-          "run_number": 11,
-          "run_started_at": "2026-02-13T09:05:35Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
           "id": 21980889499,
           "name": "CI",
           "status": "completed",
@@ -446,90 +410,18 @@
           }
         },
         {
-          "id": 21979666104,
+          "id": 21978378530,
           "name": "CI",
           "status": "completed",
           "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21979666104",
-          "created_at": "2026-02-13T08:16:54Z",
-          "updated_at": "2026-11-21T15:26:48Z",
-          "head_branch": "release-please--branches--main",
-          "head_sha": "f6ad866c9e3376348250aa1b4e42f3cc1e07b6ee",
-          "event": "pull_request_target",
-          "run_number": 9,
-          "run_started_at": "2026-02-13T08:16:54Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
-          "id": 21979521732,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21979521732",
-          "created_at": "2026-02-13T08:11:41Z",
-          "updated_at": "2026-11-21T15:26:24Z",
+          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21978378530",
+          "created_at": "2026-02-13T07:25:01Z",
+          "updated_at": "2026-11-21T15:21:39Z",
           "head_branch": "main",
-          "head_sha": "deee3d1570ad97be88afe1057a1370882bbea311",
+          "head_sha": "755e90f0078849acd038bd232410c0cf1cf90259",
           "event": "push",
-          "run_number": 8,
-          "run_started_at": "2026-02-13T08:11:41Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
-          "id": 21979521717,
-          "name": "Release",
-          "status": "completed",
-          "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21979521717",
-          "created_at": "2026-02-13T08:11:41Z",
-          "updated_at": "2026-11-21T15:27:01Z",
-          "head_branch": "main",
-          "head_sha": "deee3d1570ad97be88afe1057a1370882bbea311",
-          "event": "push",
-          "run_number": 6,
-          "run_started_at": "2026-02-13T08:11:41Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
-          "id": 21979120232,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21979120232",
-          "created_at": "2026-02-13T07:56:00Z",
-          "updated_at": "2026-11-21T15:26:02Z",
-          "head_branch": "release-please--branches--main",
-          "head_sha": "291eb595bf23fceec9d1bfd5ade1a89d2b3fee48",
-          "event": "pull_request",
-          "run_number": 7,
-          "run_started_at": "2026-02-13T07:56:00Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
-          "id": 21979120230,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-node/actions/runs/21979120230",
-          "created_at": "2026-02-13T07:56:00Z",
-          "updated_at": "2026-11-21T15:26:06Z",
-          "head_branch": "release-please--branches--main",
-          "head_sha": "291eb595bf23fceec9d1bfd5ade1a89d2b3fee48",
-          "event": "pull_request_target",
-          "run_number": 6,
-          "run_started_at": "2026-02-13T07:56:00Z",
+          "run_number": 4,
+          "run_started_at": "2026-02-13T07:25:01Z",
           "actor": {
             "login": "mruthyunjaya-lakkappanavar",
             "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
@@ -712,7 +604,7 @@
       }
     },
     "sample-app-go": {
-      "generated_at": "2026-12-06T15:07:47Z",
+      "generated_at": "2026-12-06T23:51:41Z",
       "runs": [
         {
           "id": 22063197390,
@@ -1003,36 +895,18 @@
           }
         },
         {
-          "id": 21982828277,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-go/actions/runs/21982828277",
-          "created_at": "2026-02-13T10:07:11Z",
-          "updated_at": "2026-11-21T15:34:13Z",
-          "head_branch": "demo/all-pass",
-          "head_sha": "beae2f722c38fb259de08670fc5fbf3c630c15e0",
-          "event": "pull_request_target",
-          "run_number": 16,
-          "run_started_at": "2026-02-13T10:07:11Z",
-          "actor": {
-            "login": "mruthyunjaya-lakkappanavar",
-            "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
-          }
-        },
-        {
-          "id": 21982659687,
+          "id": 21981118226,
           "name": "CI",
           "status": "completed",
           "conclusion": "failure",
-          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-go/actions/runs/21982659687",
-          "created_at": "2026-02-13T10:01:20Z",
-          "updated_at": "2026-11-21T15:34:17Z",
-          "head_branch": "demo/all-pass",
-          "head_sha": "efe14f14d527b255490fedca3fbc4cb929df4eb2",
+          "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-go/actions/runs/21981118226",
+          "created_at": "2026-02-13T09:09:23Z",
+          "updated_at": "2026-11-21T15:26:47Z",
+          "head_branch": "demo/test-failure",
+          "head_sha": "6c2ce3ea109d7c4dd93d7dedb39c1937211e5663",
           "event": "pull_request_target",
-          "run_number": 15,
-          "run_started_at": "2026-02-13T10:01:20Z",
+          "run_number": 12,
+          "run_started_at": "2026-02-13T09:09:23Z",
           "actor": {
             "login": "mruthyunjaya-lakkappanavar",
             "avatar_url": "https://avatars.githubusercontent.com/u/25620493?v=4"
