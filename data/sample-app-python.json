@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-14T12:10:29Z",
+  "generated_at": "2026-12-15T13:39:26Z",
   "runs": [
+    {
+      "id": 49359674608,
+      "name": "Guard PRs",
+      "status": "completed",
+      "conclusion": "startup_failure",
+      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/49359674608",
+      "created_at": "2026-12-14T18:24:01Z",
+      "updated_at": "2026-12-14T18:24:01Z",
+      "head_branch": "dependabot/pip/fastapi-gte-0.167.0-and-lt-1.0.0",
+      "head_sha": "7b6b40771ce3f55efc2f5f61d7837374e56dd1da",
+      "event": "pull_request_target",
+      "run_number": 60,
+      "run_started_at": "2026-12-14T18:24:01Z",
+      "actor": {
+        "login": "dependabot[bot]",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      }
+    },
+    {
+      "id": 49359652143,
+      "name": "Guard PRs",
+      "status": "completed",
+      "conclusion": "startup_failure",
+      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/49359652143",
+      "created_at": "2026-12-14T18:23:55Z",
+      "updated_at": "2026-12-14T18:23:55Z",
+      "head_branch": "dependabot/pip/uvicorn-gte-0.56.0-and-lt-1.0.0",
+      "head_sha": "a5b844bf600c42fe278eabb8c0678615a2792e4a",
+      "event": "pull_request_target",
+      "run_number": 59,
+      "run_started_at": "2026-12-14T18:23:55Z",
+      "actor": {
+        "login": "dependabot[bot]",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      }
+    },
+    {
+      "id": 49359626904,
+      "name": "Guard PRs",
+      "status": "completed",
+      "conclusion": "startup_failure",
+      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/49359626904",
+      "created_at": "2026-12-14T18:23:47Z",
+      "updated_at": "2026-12-14T18:23:47Z",
+      "head_branch": "dependabot/pip/sqlalchemy-gte-2.1.10-and-lt-3.0.0",
+      "head_sha": "9aa817bd3380c3bb2d741c3dcb00b0e56cf50b64",
+      "event": "pull_request_target",
+      "run_number": 58,
+      "run_started_at": "2026-12-14T18:23:47Z",
+      "actor": {
+        "login": "dependabot[bot]",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      }
+    },
     {
       "id": 47890200796,
       "name": "Guard PRs",
@@ -126,81 +180,9 @@
         "login": "dependabot[bot]",
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       }
-    },
-    {
-      "id": 41500376144,
-      "name": "Guard PRs",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/41500376144",
-      "created_at": "2026-11-02T18:25:08Z",
-      "updated_at": "2026-11-02T18:25:31Z",
-      "head_branch": "dependabot/pip/pytest-gte-9.2.0-and-lt-10.0.0",
-      "head_sha": "a9e406d97f946d01d988f435322a3aeb8fe38ef5",
-      "event": "pull_request_target",
-      "run_number": 50,
-      "run_started_at": "2026-11-02T18:25:08Z",
-      "actor": {
-        "login": "dependabot[bot]",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      }
-    },
-    {
-      "id": 41500356870,
-      "name": "Guard PRs",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/41500356870",
-      "created_at": "2026-11-02T18:25:01Z",
-      "updated_at": "2026-11-02T18:25:16Z",
-      "head_branch": "dependabot/pip/flake8-gte-7.5.0-and-lt-8.0.0",
-      "head_sha": "aea4be0f4f95d330b55e9a072d744b6d183ea841",
-      "event": "pull_request_target",
-      "run_number": 49,
-      "run_started_at": "2026-11-02T18:25:01Z",
-      "actor": {
-        "login": "dependabot[bot]",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      }
-    },
-    {
-      "id": 41500347010,
-      "name": "Guard PRs",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/41500347010",
-      "created_at": "2026-11-02T18:24:57Z",
-      "updated_at": "2026-11-02T18:25:08Z",
-      "head_branch": "dependabot/pip/fastapi-gte-0.162.0-and-lt-1.0.0",
-      "head_sha": "7b86cfd735dc386cb26e63e3c1a988a846a83726",
-      "event": "pull_request_target",
-      "run_number": 48,
-      "run_started_at": "2026-11-02T18:24:57Z",
-      "actor": {
-        "login": "dependabot[bot]",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      }
     }
   ],
-  "jobs": [
-    {
-      "id": 142078565905,
-      "name": "check-contributor",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/mruthyunjaya-lakkappanavar/sample-app-python/actions/runs/46484001306/job/142078565905",
-      "started_at": "2026-11-30T18:24:52Z",
-      "completed_at": "2026-11-30T18:24:59Z",
-      "run_id": 46484001306,
-      "run_number": 55,
-      "head_branch": "dependabot/pip/httpx-gte-0.29.0-and-lt-1.0.0",
-      "event": "pull_request_target",
-      "actor": {
-        "login": "dependabot[bot]",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      }
-    }
-  ],
+  "jobs": [],
   "ciStats": {
     "lint": {},
     "test": {},
